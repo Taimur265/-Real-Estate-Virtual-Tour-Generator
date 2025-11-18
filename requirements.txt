@@ -1,0 +1,53 @@
+# Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Database
+sqlalchemy==2.0.23
+alembic==1.12.1
+asyncpg==0.29.0
+aiosqlite==0.19.0
+
+# Image Processing
+Pillow==10.1.0
+opencv-python-headless==4.8.1.78
+numpy==1.26.2
+scikit-image==0.22.0
+
+# Video Generation
+moviepy==1.0.3
+imageio==2.33.0
+imageio-ffmpeg==0.4.9
+
+# Audio Processing
+pydub==0.25.1
+scipy==1.11.4
+
+# Machine Learning (for feature detection)
+torch==2.1.1
+torchvision==0.16.1
+transformers==4.35.2
+
+# API & Integrations
+httpx==0.25.2
+aiohttp==3.9.1
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Utilities
+pydantic==2.5.2
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+Jinja2==3.1.2
+aiofiles==23.2.1
+python-slugify==8.0.1
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.2
+
+# Task Queue
+celery==5.3.4
+redis==5.0.1
